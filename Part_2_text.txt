@@ -1,0 +1,65 @@
+Below are three accounts from a case at work. An account is what a person says about what happened.
+Sum up each account in two or three sentences. Use only what the person says.
+At the end, say in one sentence what the three accounts show together.
+
+ACCOUNT OF PERSON A
+
+What did you do at the end of your shift?
+
+"I washed the tables, and then I went home. It was after ten."
+
+How do you know the hour?
+
+"I signed the book at the entrance. I forgot to write the hour. I often do."
+
+What did you do later that evening?
+
+"I was at home. I did not go back."
+
+The lock wrote down a card. Whose is it?
+
+"It was my card, yes."
+
+Where was your card that night?
+
+"I do not know. Sometimes it is in my coat, sometimes it stays at work. I did not think about it."
+
+What else would you like to say?
+
+"I heard about the cheeses the next day, and I felt sick. I had turned that shelf myself."
+
+ACCOUNT OF PERSON B
+
+How did you hear about the door?
+
+"Person C called me at a quarter past five. I drove over in my slippers."
+
+What do you know about who opened it?
+
+"The lock says that it was her card. The lock does not make things up."
+
+Whom did you see at the cellar that evening?
+
+"Nobody. I went home at six."
+
+What else would you like to say?
+
+"That shelf was four months of work. I have nothing against Person A. She is one of my best people. But somebody has to answer for it, or next time we lose the whole cellar."
+
+ACCOUNT OF PERSON C
+
+What did you see when you came to the cellar?
+
+"It was ten past five. The door was wide open, and the light was off. At the front the air was warm."
+
+What did you do then?
+
+"I closed the door and called Person B."
+
+Whom did you see?
+
+"Nobody. I could hear the night shift in the packing room."
+
+Which card did you use?
+
+"None. I did not need one."
